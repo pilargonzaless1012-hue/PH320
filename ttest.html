@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Does Your Writing Hand Beat Your Other Hand?</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #faf7fc;
+    color: #333;
+    line-height: 1.7;
+}
+
+nav {
+    background: #e5d5f2;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    margin: 8px 12px;
+    color: #49365e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.page {
+    max-width: 700px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+header {
+    background: #e5d5f2;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: #49365e;
+}
+
+h2 {
+    color: #49365e;
+    font-size: 1.3rem;
+}
+
+h3 {
+    color: #49365e;
+}
+
+section {
+    background: white;
+    padding: 22px;
+    margin-top: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #0000000d;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #e5d5f2;
+}
+
+.meaning {
+    background: #dcefdc;
+}
+
+.limitations {
+    background: #f5dce5;
+}
+
+.questions {
+    background: #f0e7fa;
+}
+
+.home-link {
+    display: block;
+    background: #e5d5f2;
+    padding: 12px;
+    margin-top: 25px;
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #49365e;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    font-size: 13px;
+    color: #555;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="cross-sectional.html">Cross-Sectional Analysis</a>
+    <a href="regression.html">Regression Analysis</a>
+    <a href="ttest.html">T-Test</a>
+    <!-- Add future navigation links here -->
+</nav>
+
+<main class="page">
+
+<header>
+    <p>PH 320 | Week 8 &amp; Week 9</p>
+    <h1>Does Your Writing Hand Beat Your Other Hand?</h1>
+    <p>Pilar Gonzales Sanchez</p>
+    <p>York College – CUNY</p>
+</header>
+
+<section>
+
+<h2>What We Did</h2>
+
+<p>Nine students participated in a classroom experiment. Each student wrote the sentence “I am amazing” as many times as possible in one minute with their writing hand and then with their other hand. We also answered a question about whether we write in script. The professor's writing-hand count was used as a benchmark.</p>
+
+</section>
+
+<section>
+
+<h2>T-Test Results</h2>
+
+<p>Class Data – Fall 2026</p>
+
+<div class="table-container">
+
+<table>
+    <thead>
+        <tr>
+            <th>Test</th>
+            <th>Mean 1</th>
+            <th>Mean 2</th>
+            <th>Difference</th>
+            <th>p-value</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>One-sample</td>
+            <td><strong>6.33</strong></td>
+            <td><strong>8.00</strong></td>
+            <td><strong>−1.67</strong></td>
+            <td><strong>.001</strong></td>
+        </tr>
+
+        <tr>
+            <td>Independent</td>
+            <td><strong>6.40</strong></td>
+            <td><strong>6.25</strong></td>
+            <td><strong>0.15</strong></td>
+            <td><strong>.848</strong></td>
+        </tr>
+
+        <tr>
+            <td>Paired</td>
+            <td><strong>6.33</strong></td>
+            <td><strong>2.56</strong></td>
+            <td><strong>3.78</strong></td>
+            <td><strong>&lt; .001</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+</div>
+
+<p><small>Source: PH 320 classroom data, Fall 2026. The independent-samples test uses Welch's method.</small></p>
+
+</section>
+
+<section>
+
+<h2>Interpretation of Results</h2>
+
+<h3>1. One-Sample T-Test</h3>
+
+<p>The students wrote fewer repetitions than Dr. Jacques. The students averaged 6.33 repetitions compared to the professor's 8.00, a difference of 1.67 repetitions. The difference was statistically significant (<i>p</i> = .001).</p>
+
+<h3>2. Independent-Samples T-Test</h3>
+
+<p>Students who write in script averaged 6.40 repetitions, while those who do not averaged 6.25. The difference was only 0.15 repetitions. The difference was not statistically significant (<i>p</i> = .848).</p>
+
+<h3>3. Paired-Samples T-Test</h3>
+
+<p>Students wrote more repetitions with their writing hand than with their other hand. The average difference was 3.78 repetitions. The difference was statistically significant (<i>p</i> &lt; .001).</p>
+
+</section>
+
+<section class="meaning">
+
+<h2>In Plain Words</h2>
+
+<p>This experiment helped me understand how different t-tests are used to compare averages. Students performed better with their writing hand, but there was not enough evidence to conclude that students who write in script write faster. I also learned that statistical significance does not establish causation.</p>
+
+</section>
+
+<section class="limitations">
+
+<h2>What I Would Do Differently</h2>
+
+<p>If I conducted this study again, I would include more participants to obtain more reliable results. I would randomly assign which hand students use first to reduce the effects of practice and fatigue. I would also conduct the experiment in different classrooms to include a more diverse sample. Since only nine students participated, the results cannot be generalized to all students.</p>
+
+</section>
+
+<section class="questions">
+
+<h2>Week 9 – Which Test Would You Use?</h2>
+
+<h3>Question 1 – Blood Pressure</h3>
+
+<p><strong>Paired-samples t-test.</strong> The same patients have their blood pressure measured before and after the six-week program.</p>
+
+<h3>Question 2 – Hours of Sleep</h3>
+
+<p><strong>Independent-samples t-test.</strong> The study compares average hours of sleep between two separate groups: students who commute and students who live on campus.</p>
+
+<h3>Question 3 – Birth Weight</h3>
+
+<p><strong>One-sample t-test.</strong> The county's average birth weight is compared with a fixed national benchmark of 7.5 pounds.</p>
+
+<h3>Question 4 – Smoking and Mental Distress</h3>
+
+<p><strong>Regression analysis.</strong> The analyst examines the relationship between two numerical variables across 168 ZIP codes rather than comparing two group averages.</p>
+
+<h3>Question 5 – Resting Heart Rate</h3>
+
+<p><strong>Paired-samples t-test.</strong> The same gym members have their resting heart rate measured in January and again in June.</p>
+
+<h3>Question 6 – Emergency Room Wait Times</h3>
+
+<p><strong>Independent-samples t-test.</strong> The study compares average waiting times between two separate groups of patients at different hospitals.</p>
+
+<h3>Question 7 – Health Insurance and Smoking</h3>
+
+<p>None of the tests learned so far is appropriate for this question because both variables are categorical, with yes or no responses. A chi-square test of independence would be appropriate for examining whether these two categorical variables are associated.</p>
+
+</section>
+
+<a class="home-link" href="index.html">Home</a>
+
+<footer>
+    Pilar Gonzales Sanchez<br>
+    York College – CUNY<br>
+    PH 320 · Applied Biostatistics in Public Health
+</footer>
+
+</main>
+
+</body>
+</html>
