@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>York College Student Mental Health Survey</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #faf7fc;
+    color: #333;
+    line-height: 1.7;
+}
+
+nav {
+    background: #e5d5f2;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    margin: 8px 12px;
+    color: #49365e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.page {
+    max-width: 700px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+header {
+    background: #e5d5f2;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: #49365e;
+}
+
+h2 {
+    color: #49365e;
+    font-size: 1.3rem;
+}
+
+h3 {
+    color: #49365e;
+}
+
+section {
+    background: white;
+    padding: 22px;
+    margin-top: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #0000000d;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #e5d5f2;
+}
+
+.cleaning {
+    background: #f0e7fa;
+}
+
+.meaning {
+    background: #dcefdc;
+}
+
+.limitations {
+    background: #f5dce5;
+}
+
+.home-link {
+    display: block;
+    background: #e5d5f2;
+    padding: 12px;
+    margin-top: 25px;
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #49365e;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    font-size: 13px;
+    color: #555;
+    padding: 25px;
+}
+
+a {
+    color: #49365e;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="cross-sectional.html">Cross-Sectional Analysis</a>
+    <a href="regression.html">Regression Analysis</a>
+    <a href="ttest.html">T-Test</a>
+    <a href="survey.html">Survey Analysis</a>
+    <!-- Add future navigation links here -->
+</nav>
+
+<main class="page">
+
+<header>
+    <p>PH 320 | Week 10 &amp; Week 11</p>
+    <h1>What Is Related to York Students' Mental Health?</h1>
+    <p>Pilar Gonzales Sanchez</p>
+    <p>York College – CUNY</p>
+</header>
+
+<section>
+
+<h2>Week 10 – Survey Design</h2>
+
+<p>The purpose of this survey was to explore factors associated with mental health among York College students. The survey included questions about employment, exercise, financial impact, coursework hours, sleep hours, age, and mental health ratings.</p>
+
+<p>A total of 29 participants completed the anonymous and voluntary survey on campus. The survey used numerical questions and yes/no questions to support statistical analysis.</p>
+
+<h3>Research Questions</h3>
+
+<ul>
+    <li>Do students who work rate their mental health differently from students who do not work?</li>
+    <li>Do students who sleep more rate their mental health higher?</li>
+</ul>
+
+</section>
+
+<section class="cleaning">
+
+<h2>Week 11 – Data Cleaning</h2>
+
+<p>Before analyzing the survey results, the responses needed to be reviewed and cleaned.</p>
+
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Responses Needing Attention</th>
+    </tr>
+    <tr>
+        <td>Coursework Hours</td>
+        <td>13 of 29</td>
+    </tr>
+    <tr>
+        <td>Sleep Hours</td>
+        <td>12 of 29</td>
+    </tr>
+    <tr>
+        <td>Age</td>
+        <td>1 of 29</td>
+    </tr>
+</table>
+
+<h3>Data Cleaning Rules</h3>
+
+<ul>
+    <li>Remove words attached to numerical answers.</li>
+    <li>Replace numerical ranges with their midpoints.</li>
+    <li>Keep decimal values without rounding.</li>
+    <li>Leave the age response "30+" blank because an exact age cannot be determined.</li>
+    <li>Preserve the original responses separately from the cleaned values.</li>
+</ul>
+
+<p>Thirteen coursework responses and twelve sleep responses contained ranges or additional words. Words were removed, and ranges were replaced with their midpoints. One age response was left blank.</p>
+
+<h3>Evaluating AI Cleaning Prompts</h3>
+
+<p>Prompt C correctly describes the problems in the dataset. Prompt A incorrectly claims that mental health ratings contain missing values. Prompt B incorrectly claims that some participants answered "Maybe" to the employment question. Incorrect prompts could lead to unnecessary or incorrect changes while overlooking actual data problems.</p>
+
+</section>
+
+<section>
+
+<h2>Independent-Samples T-Test</h2>
+
+<h3>Employment and Mental Health</h3>
+
+<p>This test compares mental health ratings between students who work and students who do not work.</p>
+
+<table>
+    <tr>
+        <th>Statistical Results</th>
+        <th>Value</th>
+    </tr>
+    <tr>
+        <td>Working Students</td>
+        <td>15</td>
+    </tr>
+    <tr>
+        <td>Non-Working Students</td>
+        <td>14</td>
+    </tr>
+    <tr>
+        <td>Mean – Working Students</td>
+        <td><strong>5.20</strong></td>
+    </tr>
+    <tr>
+        <td>Mean – Non-Working Students</td>
+        <td><strong>7.00</strong></td>
+    </tr>
+    <tr>
+        <td>Difference</td>
+        <td><strong>−1.80</strong></td>
+    </tr>
+    <tr>
+        <td>p-value</td>
+        <td><strong>.020</strong></td>
+    </tr>
+</table>
+
+<h3>Interpretation of Results</h3>
+
+<p><strong>Direction:</strong> Students who work reported lower mental health ratings than students who do not work.</p>
+
+<p><strong>Size:</strong> The difference between the two groups was 1.80 points.</p>
+
+<p><strong>Belief:</strong> The difference was statistically significant because the p-value of .020 was below .05.</p>
+
+<h3>In Plain Words</h3>
+
+<p>Working students reported lower mental health ratings than non-working students, but this does not prove that employment causes poorer mental health.</p>
+
+</section>
+
+<section>
+
+<h2>Simple Linear Regression</h2>
+
+<h3>Sleep and Mental Health</h3>
+
+<p>This analysis examines the relationship between sleep hours and mental health ratings among survey participants.</p>
+
+<table>
+    <tr>
+        <th>Statistical Results</th>
+        <th>Value</th>
+    </tr>
+    <tr>
+        <td>Predictor</td>
+        <td>Sleep Hours</td>
+    </tr>
+    <tr>
+        <td>Outcome</td>
+        <td>Mental Health Rating</td>
+    </tr>
+    <tr>
+        <td>Participants</td>
+        <td>29</td>
+    </tr>
+    <tr>
+        <td>Correlation (r)</td>
+        <td><strong>+.06</strong></td>
+    </tr>
+    <tr>
+        <td>Slope (b)</td>
+        <td><strong>0.1089</strong></td>
+    </tr>
+    <tr>
+        <td>p-value</td>
+        <td><strong>.761</strong></td>
+    </tr>
+</table>
+
+<h3>Interpretation of Results</h3>
+
+<p><strong>Direction:</strong> There was a weak positive correlation between sleep hours and mental health ratings.</p>
+
+<p><strong>Size:</strong> Each additional hour of sleep was associated with an estimated increase of 0.11 points in mental health ratings.</p>
+
+<p><strong>Belief:</strong> The association was not statistically significant because the p-value of .761 was greater than .05.</p>
+
+<p><strong>Regression Write-Up:</strong> <i>r</i> = .06, <i>b</i> = 0.11, <i>p</i> = .761.</p>
+
+<h3>In Plain Words</h3>
+
+<p>The survey did not provide sufficient evidence of a relationship between sleep hours and mental health ratings.</p>
+
+</section>
+
+<section class="meaning">
+
+<h2>Public Health Implications</h2>
+
+<p>The findings suggest that employment status may be an important factor to explore when studying student mental health. Colleges could consider providing accessible mental health resources and academic support for working students.</p>
+
+<p>However, additional research is needed to better understand these relationships. Statistical associations do not establish causation.</p>
+
+</section>
+
+<section class="limitations">
+
+<h2>Limitations</h2>
+
+<p>The survey included only 29 participants who were approached on campus during one afternoon. This convenience sample may not represent the entire York College student population.</p>
+
+<p>The survey relied on self-reported information, which may contain inaccuracies. Some numerical responses also required cleaning before analysis.</p>
+
+<p>Because this was a cross-sectional survey, the findings cannot establish cause-and-effect relationships. Future research could include a larger and more diverse sample collected over multiple days.</p>
+
+</section>
+
+<section>
+
+<h2>Data Source</h2>
+
+<p>PH 320 – York College Student Mental Health Survey, Fall 2026.</p>
+
+<p><a href="https://ph320.vercel.app/week11/results.html">Official Class Survey Results</a></p>
+
+<p>Only summarized results are presented to protect participant privacy.</p>
+
+</section>
+
+<a class="home-link" href="index.html">Home</a>
+
+<footer>
+    Pilar Gonzales Sanchez<br>
+    York College – CUNY<br>
+    PH 320 · Applied Biostatistics in Public Health
+</footer>
+
+</main>
+
+</body>
+</html>
